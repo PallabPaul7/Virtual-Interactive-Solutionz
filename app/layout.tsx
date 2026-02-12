@@ -1,16 +1,15 @@
-import "./globals.css"
-import { Providers } from "@/lib/providers"
+import "./globals.css";
 
 export default function RootLayout({
   children,
 }: {
-  children: React.ReactNode
+  children: React.ReactNode;
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body>
-        <Providers>{children}</Providers>
+      <body className="bg-white dark:bg-zinc-900 transition-colors duration-500">
+        {children}
       </body>
     </html>
-  )
+  );
 }
